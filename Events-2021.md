@@ -10,7 +10,7 @@
 ### September:
 |Date|Description|Url|
 |----|-----------|---|
-|TBA||WWDC|https://developer.apple.com/wwdc21/|
+|TBA|WWDC| https://developer.apple.com/wwdc21/ |
 
 ### To Be Annouced
 - Android Developer Summit https://developer.android.com/dev-summit
