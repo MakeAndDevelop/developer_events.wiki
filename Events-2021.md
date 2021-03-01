@@ -1,4 +1,4 @@
-# Events 2021
+# Events calendar 2021
 
 ### February:
 |Date|Description|Url|
