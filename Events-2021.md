@@ -4,7 +4,7 @@
 |Date|Description|Url|
 |----|-----------|---|
 |February 24, 2021|The Android Show|https://landing.google.com/theandroidshow/|
-|February 25, 2021|dotnetConf Focus on Windows|https://channel9.msdn.com/Events/dotnetConf/Focus-on-Windows|
+|February 25, 2021|dotnetConf - Focus on Windows|https://channel9.msdn.com/Events/dotnetConf/Focus-on-Windows|
 
 ### March:
 |Date|Description|Url|
