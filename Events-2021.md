@@ -3,7 +3,7 @@
 ### February:
 |Date|Description|Url|
 |----|-----------|---|
-|February 24, 2021|The Adnroid Show|https://landing.google.com/theandroidshow/|
+|February 24, 2021|The Android Show|https://landing.google.com/theandroidshow/|
 |February 25, 2021|.NETconf Focus on Windows|https://channel9.msdn.com/Events/dotnetConf/Focus-on-Windows|
 
 ### March:
