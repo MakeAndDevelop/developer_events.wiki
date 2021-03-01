@@ -6,7 +6,7 @@ Repo to collect dates of developer events of interest
 
 #### Sources:
 Events are announced on sites of tech companies, blogs or other channels, we call those event sources.
--[Source list page](https://github.com/MakeAndDevelop/developer_events/wiki/Sources)
+- [Source list page](https://github.com/MakeAndDevelop/developer_events/wiki/Sources)
 
 ## To contribute
 Where are happy to receive contributions, to keep everything organized please take the following points in consideration.
