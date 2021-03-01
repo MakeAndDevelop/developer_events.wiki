@@ -13,10 +13,12 @@ Where are happy to receive contributions, to keep everything organized please ta
 - Use the following format when adding events:
 ```md
 ### Month:
-|Date|Description|Url|Tech Tags|
-|----|-----------|---|---------|
-|Month from-to, year `March 10, 2021` or `March 10-11, 2021`)|Description: eg: `Android dev Summit`|url of the event|Tags eg: `Android; Mobile`|
+|Date|Description|Url|Registration|Tech Tags|
+|----|-----------|---|------------|---------|
+|Month from-to, year `March 10, 2021` or `March 10-11, 2021`)|Description, eg: `Android dev Summit`|url of the event|Registration info, e.g.: `Ticket cost $299` or  `Free registration required` |Tags eg: `Android; Mobile`|
 ```
-- Please update the source list this will help us in the future to find new events quickly.
 - Try to use relevant but concise tags, preferably: `Technology; Area`
+- Add registration info, like tickets costs or required free registration
+- Please update the source list this will help us in the future to find new events quickly.
+
 
