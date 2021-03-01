@@ -16,8 +16,8 @@
 ### April:
 |Date|Description|Url|Registration|Tech Tags|
 |----|-----------|---|------------|---------|
-|April 14-16, 2021|React Summit|https://remote.reactsummit.com/|`Free for basic access|Pay for extended access`|React; Web|
-|April 13-14, 2021|Angular Global Summit|https://angular.geekle.us/|`Free for basic access|Pay for extended access`|Angular; Web|
+|April 14-16, 2021|React Summit|https://remote.reactsummit.com/|`Free for basic access - Pay for extended access`|React; Web|
+|April 13-14, 2021|Angular Global Summit|https://angular.geekle.us/|`Free for basic access - Pay for extended access`|Angular; Web|
 |April 13-14, 2021|ng-conf workshops|https://www.2021.ng-conf.org/|`Registration cost: $299 - $449`|Angular; Web|
 |April 22-23, 2021|ng-conf conference|https://www.2021.ng-conf.org/|`Registration cost: $299 - $449`|Angular; Web|
 
