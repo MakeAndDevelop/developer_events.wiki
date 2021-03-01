@@ -18,5 +18,5 @@ Please use the following format:
 ### Month:
 |Date|Description|Url|Tech Tags|
 |----|-----------|---|---------|
-|Month day/from-to, year|Description: eg: Adnroid dev Summit|url of the event|tags eg: "Android; Mobile"|
+|Month from-to, year|Description: eg: Adnroid dev Summit|url of the event|tags eg: "Android; Mobile"|
 ```
