@@ -13,10 +13,14 @@ Repo to collect dates of developer events of interest
 - [Google Dev Events](https://developers.google.com/events)
 
 ## To contribute
-Please use the following format:
+Where are happy to receive contributions, to keep everything organized please take the following points in consideration.
+- Use the following format when adding events:
 ```md
 ### Month:
 |Date|Description|Url|Tech Tags|
 |----|-----------|---|---------|
 |Month from-to, year (March 10, 2021 or March 10-11, 2021)|Description: eg: Adnroid dev Summit|url of the event|Tags eg: "Android; Mobile"|
 ```
+- Please update the source list this will help us in the future to find new events quickly.
+- Try to use relevant but concise tags
+
