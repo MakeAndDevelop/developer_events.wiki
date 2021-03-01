@@ -1,5 +1,5 @@
 # Developer events
-Repo to collect dates of developer events of interest
+Repo to collect dates/url's of developer events of interest
 
 #### Event calendars
 [Events calendar 2021](https://github.com/MakeAndDevelop/developer_events/wiki/Events-2021)
