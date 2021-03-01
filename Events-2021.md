@@ -9,17 +9,17 @@
 ### March:
 |Date|Description|Url|Registration|Tech Tags|
 |----|-----------|---|------------|---------|
-|March 3 2021|Flutter Engage|https://events.flutter.dev/|`Free registration required`|Flutter; Mobile|
-|March 2–4, 2021|Microsoft Ignite|https://myignite.microsoft.com/home|`Free registration required`|.NET; Microsoft|
-|March 27, 2021|React fwdays|https://fwdays.com/en/event/react-fwdays-2021|`Free registration required`|React; Web|
+|March 3 2021|Flutter Engage|https://events.flutter.dev/|`Free registration`|Flutter; Mobile|
+|March 2–4, 2021|Microsoft Ignite|https://myignite.microsoft.com/home|`Free registration`|.NET; Microsoft|
+|March 27, 2021|React fwdays|https://fwdays.com/en/event/react-fwdays-2021|`Free registration`|React; Web|
 
 ### April:
 |Date|Description|Url|Registration|Tech Tags|
 |----|-----------|---|------------|---------|
-|April 14-16, 2021|React Summit|https://remote.reactsummit.com/|`Free for basic access - Pay for extended access`|React; Web|
-|April 13-14, 2021|Angular Global Summit|https://angular.geekle.us/|`Free for basic access - Pay for extended access`|Angular; Web|
-|April 13-14, 2021|ng-conf workshops|https://www.2021.ng-conf.org/|`Registration cost: $299 - $449`|Angular; Web|
-|April 22-23, 2021|ng-conf conference|https://www.2021.ng-conf.org/|`Registration cost: $299 - $449`|Angular; Web|
+|April 14-16, 2021|React Summit|https://remote.reactsummit.com/|`Free basic access - Pay for extended access`|React; Web|
+|April 13-14, 2021|Angular Global Summit|https://angular.geekle.us/|`Free basic access - Pay for extended access`|Angular; Web|
+|April 13-14, 2021|ng-conf workshops|https://www.2021.ng-conf.org/|`Ticket: $299 - $449`|Angular; Web|
+|April 22-23, 2021|ng-conf conference|https://www.2021.ng-conf.org/|`Ticket: $299 - $449`|Angular; Web|
 
 ### September:
 |Date|Description|Url|Registration|Tech Tags|
