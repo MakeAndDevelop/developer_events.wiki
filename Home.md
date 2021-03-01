@@ -7,7 +7,7 @@ Repo to collect dates of developer events of interest
 - [App Developer Conference - Amsterdam](https://appdevcon.nl/)
 
 #### Sources:
-- [Angular Developer Events](https://angular.io/events)
-- [React Developer Events](https://reactjs.org/community/conferences.html)
-- [Microsoft Developer Events](https://channel9.msdn.com/Browse/Events)
-- [Google Developer Events](https://developers.google.com/events)
+- [Angular Dev Events](https://angular.io/events)
+- [React Dev Events](https://reactjs.org/community/conferences.html)
+- [Microsoft Dev Events](https://channel9.msdn.com/Browse/Events)
+- [Google Dev Events](https://developers.google.com/events)
