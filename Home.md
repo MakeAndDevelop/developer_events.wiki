@@ -15,7 +15,7 @@ Where are happy to receive contributions, to keep everything organized please ta
 ### Month:
 |Date|Description|Url|Registration|Tech Tags|
 |----|-----------|---|------------|---------|
-|Month from-to, year `March 10, 2021` or `March 10-11, 2021`)|Description, eg: `Android dev Summit`|url of the event|Registration info, e.g.: `Ticket cost $299` or  `Free registration required` |Tags eg: `Android; Mobile`|
+|Month from-to, year (March 10, 2021) or (March 10-11, 2021))|Description, eg: "Android dev Summit"|url of the event|Registration info, e.g.: "Ticket cost $299" or  "Free registration required" |Tags eg: "Android; Mobile"|
 ```
 - Try to use relevant but concise tags, preferably: `Technology; Area`
 - Add registration info, like tickets costs or required free registration
