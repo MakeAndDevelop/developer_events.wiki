@@ -1,11 +1,21 @@
 # Events 2021
 
+### February:
+|Date|Description|Url|
+|----|-----------|---|
+|February 25, 2021|.NETconf Focus on Windows|https://channel9.msdn.com/Events/dotnetConf/Focus-on-Windows|
+
 ### March:
 |Date|Description|Url|
 |----|-----------|---|
 |March 3 2021|Flutter Engage|https://events.flutter.dev/|
 |March 2–4, 2021|Microsoft Ignite|https://myignite.microsoft.com/home|
+|March 27, 2021|React fwdays|https://fwdays.com/en/event/react-fwdays-2021|
 
+### April:
+|Date|Description|Url|
+|----|-----------|---|
+|April 14-16, 2021|React Summit|https://remote.reactsummit.com/|
 
 ### September:
 |Date|Description|Url|
@@ -16,4 +26,4 @@
 - Android Developer Summit https://developer.android.com/dev-summit
 
 ### TBA Hardware related:
-- iPhone launch september/october 2021
+- iPhone launch September/October 2021
