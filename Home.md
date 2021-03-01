@@ -1,7 +1,7 @@
 # Developer events
 Repo to collect dates of developer events of interest
 
-[Events 2021](https://github.com/MakeAndDevelop/developer_events/wiki/Events-2021)
+[Events calendar 2021](https://github.com/MakeAndDevelop/developer_events/wiki/Events-2021)
 
 #### Keep an eye on:
 - [App Developer Conference - Amsterdam](https://appdevcon.nl/)
