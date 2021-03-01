@@ -25,5 +25,5 @@
 ### To Be Annouced
 - Android Developer Summit https://developer.android.com/dev-summit
 
-### TBA Hardware related:
+### To Be Annouced Hardware related:
 - iPhone launch September/October 2021
