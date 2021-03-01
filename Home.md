@@ -19,8 +19,8 @@ Where are happy to receive contributions, to keep everything organized please ta
 ### Month:
 |Date|Description|Url|Tech Tags|
 |----|-----------|---|---------|
-|Month from-to, year (March 10, 2021 or March 10-11, 2021)|Description: eg: Adnroid dev Summit|url of the event|Tags eg: "Android; Mobile"|
+|Month from-to, year `March 10, 2021` or `March 10-11, 2021`)|Description: eg: `Android dev Summit`|url of the event|Tags eg: `Android; Mobile`|
 ```
 - Please update the source list this will help us in the future to find new events quickly.
-- Try to use relevant but concise tags
+- Try to use relevant but concise tags, preferably: `Technology; Area`
 
