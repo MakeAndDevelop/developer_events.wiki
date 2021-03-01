@@ -11,3 +11,12 @@ Repo to collect dates of developer events of interest
 - [React Dev Events](https://reactjs.org/community/conferences.html)
 - [Microsoft Dev Events](https://channel9.msdn.com/Browse/Events)
 - [Google Dev Events](https://developers.google.com/events)
+
+## To contribute
+Please use the following format:
+```md
+### Month:
+|Date|Description|Url|Tech Tags|
+|----|-----------|---|---------|
+|Month day/from-to, year|Description: eg: Adnroid dev Summit|url of the event|tags eg: "Android; Mobile"|
+```
